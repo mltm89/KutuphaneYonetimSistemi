@@ -1,0 +1,6 @@
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneSistemYonetimi\bin\Debug\KutuphaneSistemYonetimi.dll
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneSistemYonetimi\bin\Debug\KutuphaneSistemYonetimi.pdb
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneSistemYonetimi\obj\Debug\DataAccessLayers.csproj.AssemblyReference.cache
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneSistemYonetimi\obj\Debug\DataAccessLayers.csproj.CoreCompileInputs.cache
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneSistemYonetimi\obj\Debug\KutuphaneSistemYonetimi.dll
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneSistemYonetimi\obj\Debug\KutuphaneSistemYonetimi.pdb

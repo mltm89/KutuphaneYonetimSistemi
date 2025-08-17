@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAccessLayers", "KutuphaneSistemYonetimi\DataAccessLayers.csproj", "{EEB49736-4FF9-4C60-AB26-EC5386A5C18F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KutuphaneYonetimSistemi", "KutuphaneYonetiminSistemi\KutuphaneYonetimSistemi.csproj", "{B84FDEF0-3913-49D0-97CC-ACC47BC1D094}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EEB49736-4FF9-4C60-AB26-EC5386A5C18F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EEB49736-4FF9-4C60-AB26-EC5386A5C18F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EEB49736-4FF9-4C60-AB26-EC5386A5C18F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EEB49736-4FF9-4C60-AB26-EC5386A5C18F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B84FDEF0-3913-49D0-97CC-ACC47BC1D094}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B84FDEF0-3913-49D0-97CC-ACC47BC1D094}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B84FDEF0-3913-49D0-97CC-ACC47BC1D094}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B84FDEF0-3913-49D0-97CC-ACC47BC1D094}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB43E906-57A1-4FC7-8491-673FF2C5F927}
+	EndGlobalSection
+EndGlobal

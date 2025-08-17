@@ -1,0 +1,11 @@
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\bin\Debug\KutuphaneYonetiminSistemi.exe.config
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\bin\Debug\KutuphaneYonetiminSistemi.exe
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\bin\Debug\KutuphaneYonetiminSistemi.pdb
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\bin\Debug\KutuphaneSistemYonetimi.dll
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\bin\Debug\KutuphaneSistemYonetimi.pdb
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\obj\Debug\KutuphaneYonetimSistemi.csproj.AssemblyReference.cache
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\obj\Debug\KutuphaneYonetimSistemi.csproj.CoreCompileInputs.cache
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\obj\Debug\Kutuphan.9AB83282.Up2Date
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\obj\Debug\KutuphaneYonetiminSistemi.exe
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\obj\Debug\KutuphaneYonetiminSistemi.pdb
+C:\Users\caspe\source\repos\KutuphaneSistemYonetimi\KutuphaneYonetiminSistemi\obj\Debug\KutuphaneYonetiminSistemi.exe.config
